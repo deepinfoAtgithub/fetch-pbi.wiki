@@ -7,6 +7,14 @@
 ### 1. This utility will show the list of all the Workspaces/Groups.
 ### 2. Select a particular Workspace/Group to see all the Datasets, Dashboards and Reports.
 
-# Important Instructions - For you to succeed in 1st attempt  
+![C# Windows Application](https://github.com/deepinfoAtgithub/fetch-pbi/blob/master/App_Screenshot.png)
+
+# Important Instructions - To succeed in 1st attempt  
+<ul>
+<li>
 _Make sure you are using Microsoft.IdentityModel.Clients.ActiveDirectory.****3.19.8\lib\net45\Microsoft.IdentityModel.Clients.ActiveDirectory.dll_
+</li>
+<li>Try to use Visual Studio 2017</li>
+</ul>
+
 
