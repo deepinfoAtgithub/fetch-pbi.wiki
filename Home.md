@@ -7,7 +7,7 @@
 ### 1. This utility will show the list of all the Workspaces/Groups.
 ### 2. Select a particular Workspace/Group to see all the Datasets, Dashboards and Reports.
 
-![C# Windows Application](https://github.com/deepinfoAtgithub/fetch-pbi/blob/master/App_Screenshot.png)
+![C# Windows Application](https://github.com/deepinfoAtgithub/fetch-pbi/blob/master/App_Screen_Phot.png)
 
 # Important Instructions - To succeed in 1st attempt  
 <ul>
